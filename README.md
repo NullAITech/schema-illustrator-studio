@@ -20,7 +20,7 @@
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/schema-illustrator-studio.git
+git clone https://github.com/NullAITech/schema-illustrator-studio.git
 cd schema-illustrator-studio
 python3 -m pip install -e ".[dev]"
 
@@ -70,7 +70,7 @@ flowchart LR
 
 ## Overview
 
-- **Dossier**: [Zoth Studio v2 entry](https://zoth.nullai.tech/tools/schema-illustrator-studio)
+- **Dossier**: [Zoth Studio v2 entry](https://zoth.tech/tools/schema-illustrator-studio)
 - **Default Loopback Endpoint**: `http://127.0.0.1:8099`
 - **Runtime Dependencies**: Zero external Python runtime packages (100% Python `stdlib`)
 - **Entry points**: `schema-illustrator` and `schema-illustrator-studio` (`pyproject.toml [project.scripts]` → `schema_illustrator_studio.cli:main`); standalone launcher `server.py` (`--host 127.0.0.1 --port 8099`)
@@ -218,4 +218,4 @@ Schema Illustrator Studio is free and open-source software with no paywalls. Opt
 
 ## License & Attribution
 
-MIT License — Engineered by **Neal Frazier Tech (`@1nc0gn30`) • NullAI Platform** ([https://nullai.tech](https://nullai.tech)) • [GitHub Repository](https://github.com/1nc0gn30/schema-illustrator-studio). See [LICENSE](LICENSE) for full text.
+MIT License — Engineered by **Neal Frazier Tech (`@1nc0gn30`) • NullAI Platform** ([https://nullai.tech](https://nullai.tech)) • [GitHub Repository](https://github.com/NullAITech/schema-illustrator-studio). See [LICENSE](LICENSE) for full text.
